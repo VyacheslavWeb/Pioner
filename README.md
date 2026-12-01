@@ -3,7 +3,7 @@
 **Pioner** — это адаптивный веб-сайт российского завода силовых машин. Только вёрстка.
 
 🌐 Просмотр:
-[Pioner](https://adamchereshniuk.github.io/Pioner/)
+[Pioner](https://vyacheslavweb.github.io/Pioner/)
 
 🎨 Макет:
 [Figma](https://www.figma.com/design/KgaqUvq5vulYtN3G9dEzpb/ПИОНЕР--Community-?node-id=0-1&p=f&t=yEvFYWvH3xhLlQMU-0)
